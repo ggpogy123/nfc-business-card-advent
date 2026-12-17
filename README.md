@@ -8,7 +8,7 @@ A credit card sized (85 x 54 mm) NFC business card PCB made in EasyEDA Standard 
 - **Routing:** The inner end of the spiral antenna goes to the bottom layer through a via so it can pass under the coil without shorting. Traces around the tiny XQFN8 chip use 0.127 mm (5 mil) width and spacing so JLCPCB can make it cleanly on a normal 2 layer board.
 
 ## Specs
-- **Board Size:** 85 x 54 mm rounded rectangle (2 layer FR4 / blue soldermask / white silkscreen)
+- **Board Size:** 85 x 54 mm rounded rectangle with a 4 mm top keyring hole (2 layer FR4 / blue soldermask / white silkscreen)
 - **NFC Chip:** NXP NT3H2111W0FHKH (XQFN8 / 1.6 x 1.6 mm / 0.5 mm pitch)
 - **LED & Passives:** 0805 yellow LED (17-21SUYC/TR8) / 0603 47 ohm resistor / 0603 220 nF capacitor
 - **Antenna:** Built in 13.56 MHz rectangular PCB spiral coil
